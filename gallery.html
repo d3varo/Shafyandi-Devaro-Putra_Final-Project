@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Portofolio - Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand">" Larp until you can't "</a>
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="profile.html" class="nav-link">About Me</a></li>
+          <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1 class="page-title">Fotografi</h1>
+      <p class="section-sub">The Art Of <span class="text-accent">Noticing:</span></p>
+
+      <div class="gallery-grid">
+
+        <article class="gallery-card">
+          <div class="media-wrapper ratio-16-9">
+          
+            <img
+              src="assets/karya-1.jpg"
+              alt="Karya Dokumentasi 1"
+              class="media-img preview-trigger"
+              loading="lazy"
+              data-title="Pantai Drini, Yogyakarta"
+              data-desc="24 Juli 2026"
+            >
+          </div>
+          <div class="gallery-body">
+            <h2>Pantai Drini, Yogyakarta, 2026</h2>
+            <p class="tabular"><i>24 Juli 2026</i></p>
+          </div>
+        </article>
+
+
+        <article class="gallery-card">
+          <div class="media-wrapper ratio-16-9">
+            <img
+              src="assets/karya-2.jpg"
+              alt="Karya Dokumentasi 2"
+              class="media-img preview-trigger"
+              loading="lazy"
+              data-title="Stasiun LRT Dukuh Atas, Jakarta"
+              data-desc="9 Oktober 2026"
+            >
+          </div>
+          <div class="gallery-body">
+            <h2>Stasiun LRT Dukuh Atas, Jakarta</h2>
+            <p class="tabular"><i>9 Oktober 2026</i></p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span class="tabular">2026 - Devaro</span></p>
+    </div>
+  </footer>
+
+  <div id="preview-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Tutup pratinjau">&times;</button>
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="Karya">
+      </div>
+      <div class="modal-info">
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

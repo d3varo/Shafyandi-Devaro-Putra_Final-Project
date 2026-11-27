@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand">" Larp until you can't "</a>
+
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="profile.html" class="nav-link">About Me</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+  <h1 class="hero-name">Hola! aku Shafy.</h1>
+  <p class="hero-sub">
+    Seorang individu yang sedang belajar pengembangan web, khususnya di bidang <b><span class="text-accent">front-end</span></b>.
+  </p>
+  <div class="hero-actions">
+    <a href="gallery.html" class="btn btn-primary">Lihat Karya</a>
+    <a href="profile.html" class="btn btn-secondary">Tentang Saya</a>
+  </div>
+</section>
+    <section id="proudest-work" class="section">
+      <h2 class="section-title">My Proudest Work</h2>
+        <p class="hero-sub">
+    Aku juga suka <b><span class="text-accent">video editing</span></b> !
+  </p>
+
+      <article class="featured-card">
+        <div class="media-wrapper ratio-16-9">
+          <img
+            src="assets/thumbnail.jpg"
+            alt="Thumbnail Video Proudest Work"
+            class="media-img preview-trigger"
+            loading="lazy"
+            data-title="Smart Flood Warning System | Video PjBL MKWK UPNVJ Kelompok 1 Kelas C-Informatika 2026"
+            data-desc="Pada projek ini, saya berkontribusi sebagai Video Editor dan Desainer untuk thumbnail video terkait"
+            data-link="https://youtu.be/kZU0UsxpcPQ"
+          
+          >
+            </button>
+        </div>
+
+        <div class="featured-body">
+          <h3 class="featured-title">Smart Flood Warning System | Video PjBL MKWK UPNVJ Kelompok 1 Kelas C-Informatika 2026</h3>
+
+          <p class="featured-desc">
+            Pada projek ini, saya berkontribusi sebagai <b><i>Video Editor</b></i> dan <b><i>Desainer</i></b> untuk thumbnail video terkait
+          </p>
+
+          <div class="card-actions">
+            <button
+              type="button"
+              class="btn btn-primary preview-trigger"
+              data-img="assets/thumbnail.jpg"
+              data-title="Smart Flood Warning System | Video PjBL MKWK UPNVJ Kelompok 1 Kelas C-Informatika 2026"
+              data-desc="Pada projek ini, saya berkontribusi sebagai Video Editor dan Desainer untuk thumbnail video terkait"
+              data-link="https://youtu.be/kZU0UsxpcPQ"
+            >
+              Lihat Detail
+            </button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span class="tabular">2026 - Devaro</span></p>
+    </div>
+  </footer>
+
+  <div id="preview-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Tutup pratinjau">&times;</button>
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="Karya">
+      </div>
+      <div class="modal-info">
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+        <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Tonton!</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
